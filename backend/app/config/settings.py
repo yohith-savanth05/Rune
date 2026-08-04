@@ -61,3 +61,10 @@ MAX_CLIPS = 5
 VIDEO_EXTENSION = ".mp4"
 
 SUBTITLE_EXTENSION = ".srt"
+
+# ==========================================================
+# CLIP EXTRACTION SETTINGS
+# ==========================================================
+
+CLIP_VIDEO_CODEC = "libx264"
+CLIP_AUDIO_CODEC = "aac"
